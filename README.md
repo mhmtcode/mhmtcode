@@ -1,16 +1,43 @@
 # Hallo, ich bin Mehmet
 
-Ich entwickle Web-, Desktop- und Mobile-Anwendungen mit C# und .NET.
+Ich bin .NET-Softwareentwickler aus Duisburg mit über 8 Jahren Erfahrung in der Entwicklung von Webanwendungen und Unternehmenssoftware. Seit 2023 arbeite ich als freiberuflicher Entwickler für kleine Unternehmen in Deutschland.
+
+**Ich suche eine Festanstellung als C#/.NET-Entwickler (Backend oder Full-Stack) in NRW oder remote.**
 
 ## Technologien
 
-- **Backend:** C#, ASP.NET Core MVC, ASP.NET MVC
-- **Desktop und Mobile:** WinForms, .NET MAUI
-- **Datenbanken:** SQL Server, SQLite
-- **Frontend:** HTML, CSS, JavaScript, TypeScript
+- **Backend:** C#, .NET, ASP.NET Core (MVC und Web API), REST APIs
+- **Datenzugriff:** Entity Framework Core, Dapper, ADO.NET
+- **Datenbanken:** Microsoft SQL Server (T-SQL), SQLite, MySQL
+- **Desktop und Mobile:** WinForms, DevExpress, .NET MAUI
+- **Frontend:** JavaScript, jQuery, Bootstrap, HTML, CSS
+- **Werkzeuge:** Git, GitHub Actions, Linux, nginx, Jira
 
-## Ausgewählte Projekte
+## Live-Projekte
 
-- [FruitPOS](https://github.com/mhmtcode/nesneTanimaProjesi): Kassensystem mit Produkterkennung per Kamera
-- [Pertakip](https://github.com/mhmtcode/pertakip1): Zeiterfassung per PIN und Foto
-- [XORM](https://github.com/mhmtcode/XORM): C#-Bibliothek für den Datenbankzugriff
+### [xtrem-werbung.de](https://xtrem-werbung.de)
+
+Zweisprachige Website mit eigenem Admin-Panel für einen Werbetechnik-Betrieb.
+
+- ASP.NET Core MVC (.NET 10), Entity Framework Core und SQLite
+- Automatische Bild- und Videooptimierung
+- CI/CD mit GitHub Actions auf einem Linux-Server
+- Mobiler PageSpeed-Score von 72 auf 97 verbessert
+
+### IoT-Temperaturmessung
+
+Ein ESP32-S3 misst die Außentemperatur und sendet alle 15 Minuten einen Messwert an eine eigene ASP.NET Core API. Die API ist mit einem API-Key geschützt.
+
+## Projekte auf GitHub
+
+- [FruitPOS](https://github.com/mhmtcode/nesneTanimaProjesi): Kassensystem mit Produkterkennung per Kamera (ML.NET, OpenCV)
+- [Pertakip](https://github.com/mhmtcode/pertakip1): Zeiterfassung per PIN und Foto (.NET MAUI)
+- [XORM](https://github.com/mhmtcode/XORM): C#-Bibliothek für den Datenbankzugriff (ADO.NET)
+
+## Sprachen
+
+Türkisch (Muttersprache), Deutsch (B1), Englisch (Grundkenntnisse)
+
+## Kontakt
+
+[LinkedIn](https://www.linkedin.com/in/mehmet-karahuyuk)
