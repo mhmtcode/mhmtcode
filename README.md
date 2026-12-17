@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hallo, ich bin Mehmet
 
-<!--
-**mhmtcode/mhmtcode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ich entwickle Web-, Desktop- und Mobile-Anwendungen mit C# und .NET.
 
-Here are some ideas to get you started:
+## Technologien
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Backend:** C#, ASP.NET Core MVC, ASP.NET MVC
+- **Desktop und Mobile:** WinForms, .NET MAUI
+- **Datenbanken:** SQL Server, SQLite
+- **Frontend:** HTML, CSS, JavaScript, TypeScript
+
+## Ausgewählte Projekte
+
+- [FruitPOS](https://github.com/mhmtcode/nesneTanimaProjesi): Kassensystem mit Produkterkennung per Kamera
+- [Pertakip](https://github.com/mhmtcode/pertakip1): Zeiterfassung per PIN und Foto
+- [XORM](https://github.com/mhmtcode/XORM): C#-Bibliothek für den Datenbankzugriff
