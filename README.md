@@ -8,12 +8,21 @@ Ich bin .NET-Softwareentwickler aus Duisburg mit über 8 Jahren Erfahrung in der
 
 - **Backend:** C#, .NET, ASP.NET Core (MVC und Web API), REST APIs
 - **Datenzugriff:** Entity Framework Core, Dapper, ADO.NET
-- **Datenbanken:** Microsoft SQL Server (T-SQL), SQLite, MySQL
+- **Datenbanken:** Microsoft SQL Server (T-SQL), PostgreSQL, SQLite, MySQL
 - **Desktop und Mobile:** WinForms, DevExpress, .NET MAUI
-- **Frontend:** JavaScript, jQuery, Bootstrap, HTML, CSS
+- **Frontend:** JavaScript, TypeScript, jQuery, Bootstrap, HTML, CSS
 - **Werkzeuge:** Git, GitHub Actions, Linux, nginx, Jira
 
 ## Live-Projekte
+
+### [PersonLog](https://personlog.de/de)
+
+Personalzeiterfassung für Unternehmen mit mehreren Standorten.
+
+- Kommen und Gehen per PIN am Tablet mit Fotobestätigung
+- Offline-fähig mit automatischer Synchronisierung
+- Zentrales Web-Dashboard für alle Standorte
+- ASP.NET Core API, .NET MAUI, PostgreSQL und TypeScript
 
 ### [xtrem-werbung.de](https://xtrem-werbung.de)
 
@@ -31,7 +40,7 @@ Ein ESP32-S3 misst die Außentemperatur und sendet alle 15 Minuten einen Messwer
 ## Projekte auf GitHub
 
 - [FruitPOS](https://github.com/mhmtcode/nesneTanimaProjesi): Kassensystem mit Produkterkennung per Kamera (ML.NET, OpenCV)
-- [Pertakip](https://github.com/mhmtcode/pertakip1): Zeiterfassung per PIN und Foto (.NET MAUI)
+- [Pertakip](https://github.com/mhmtcode/pertakip1): Prototyp einer Zeiterfassung per PIN und Foto (.NET MAUI)
 - [XORM](https://github.com/mhmtcode/XORM): C#-Bibliothek für den Datenbankzugriff (ADO.NET)
 
 ## Sprachen
@@ -40,4 +49,5 @@ Türkisch (Muttersprache), Deutsch (B1), Englisch (Grundkenntnisse)
 
 ## Kontakt
 
-[LinkedIn](https://www.linkedin.com/in/mehmet-karahuyuk)
+- Website: [mehmetkarahuyuk.de](https://mehmetkarahuyuk.de/)
+- LinkedIn: [mehmet-karahuyuk](https://www.linkedin.com/in/mehmet-karahuyuk)
